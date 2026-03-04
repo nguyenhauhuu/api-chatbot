@@ -1,0 +1,10 @@
+# Virtual environment
+chatbot_env/
+
+# Python cache
+__pycache__/
+
+# Data folder
+data/
+
+flashrank_cache/
